@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Restaurante Família Kariri — Pedir Delivery ou Visitar no CTN</title>
+  <meta name="description" content="34 anos de tradição nordestina no CTN (Bairro do Limão, SP). Peça Buchada, o Maior Baião de Dois de SP, Mandioca Cremosa e Carne de Sol pelo iFood, 99, Rappi, Keeta ou WhatsApp." />
+  <meta property="og:title" content="Restaurante Família Kariri — Delivery & CTN" />
+  <meta property="og:description" content="Buchada, Baião de Dois, Mandioca Cremosa e Carne de Sol. Escolha seu app e peça agora!" />
+  <meta property="og:image" content="hero-baiao.jpg" />
+  <meta name="theme-color" content="#1B120B" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Meta Pixel Code (Restaurante Família Kariri Event Data: 1794297315137264) -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1794297315137264');
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent', {
+      content_name: 'Hub Delivery Familia Kariri',
+      content_category: 'Restaurante Nordestino'
+    });
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1794297315137264&ev=PageView&noscript=1" alt="" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root {
+      --bg: #160F0A;
+      --surface: #221710;
+      --surface-2: #2C1E14;
+      --border: rgba(245, 211, 166, 0.14);
+      --text: #FFF8EE;
+      --muted: #CBBBA7;
+      --accent: #E8822A;
+      --accent-soft: rgba(232, 130, 42, 0.16);
+      --gold: #F5C26B;
+      --green: #25D366;
+      --ifood: #EA1D2C;
+      --rappi: #FF441F;
+      --n99: #FFBE00;
+      --keeta: #FFD100;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(120% 60% at 50% 0%, rgba(232, 130, 42, 0.22) 0%, rgba(22, 15, 10, 0) 58%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      padding: 16px 16px 36px;
+    }
+
+    .shell {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Hero Card */
+    .hero {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .hero-media {
+      position: relative;
+      height: 196px;
+      overflow: hidden;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      display: block;
+      filter: brightness(0.84) contrast(1.06);
+    }
+
+    .hero-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(22, 15, 10, 0.18) 0%, rgba(22, 15, 10, 0.94) 100%);
+    }
+
+    .hero-badges {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      z-index: 2;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      background: rgba(22, 15, 10, 0.72);
+      border: 1px solid rgba(255, 248, 238, 0.16);
+      color: var(--text);
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #22C55E;
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+    }
+    .dot.closed {
+      background: #F59E0B;
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.25);
+    }
+
+    .hero-body {
+      padding: 0 20px 20px;
+      margin-top: -42px;
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 28px;
+      line-height: 1.08;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .dishes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .dish-chip {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--gold);
+      background: rgba(245, 194, 107, 0.11);
+      border: 1px solid rgba(245, 194, 107, 0.24);
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+
+    /* Section Header */
+    .section-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--gold);
+      padding: 0 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .section-label span.hint {
+      font-weight: 500;
+      text-transform: none;
+      letter-spacing: 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* CTA Buttons */
+    .btn-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cta {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta:active {
+      transform: scale(0.985);
+    }
+
+    .cta.primary-ifood {
+      background: linear-gradient(135deg, #EA1D2C 0%, #C61120 100%);
+      border-color: rgba(255, 255, 255, 0.18);
+      box-shadow: 0 10px 26px rgba(234, 29, 44, 0.34);
+    }
+
+    .cta.primary-whats {
+      background: linear-gradient(135deg, #1E9E52 0%, #157D40 100%);
+      border-color: rgba(255, 255, 255, 0.18);
+      box-shadow: 0 10px 24px rgba(30, 158, 82, 0.28);
+    }
+
+    .cta:not(.primary-ifood):not(.primary-whats):hover {
+      background: var(--surface-2);
+      border-color: rgba(245, 194, 107, 0.32);
+    }
+
+    .cta-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 14px;
+      flex-shrink: 0;
+      letter-spacing: -0.03em;
+    }
+
+    .ico-ifood { background: rgba(255, 255, 255, 0.18); color: #fff; font-size: 13px; }
+    .ico-99 { background: var(--n99); color: #1A1400; font-size: 16px; }
+    .ico-rappi { background: var(--rappi); color: #fff; font-size: 13px; }
+    .ico-keeta { background: var(--keeta); color: #1A1400; font-size: 12px; }
+    .ico-whats { background: rgba(255, 255, 255, 0.18); color: #fff; }
+
+    .cta-text {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .cta-title {
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.2;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cta-sub {
+      font-size: 12.5px;
+      color: rgba(255, 248, 238, 0.8);
+      margin-top: 2px;
+    }
+
+    .cta:not(.primary-ifood):not(.primary-whats) .cta-sub {
+      color: var(--muted);
+    }
+
+    .tag-fast {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.22);
+      color: #fff;
+    }
+
+    .arrow {
+      font-size: 18px;
+      opacity: 0.75;
+      flex-shrink: 0;
+    }
+
+    /* Quick Dish Strip */
+    .preview-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .dish-card {
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .dish-card img {
+      width: 100%;
+      height: 106px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .dish-card-cap {
+      padding: 9px 11px;
+    }
+
+    .dish-card-cap strong {
+      display: block;
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    .dish-card-cap span {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    /* Info Card */
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .info-row strong { color: var(--text); }
+
+    .mini-links {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .mini-btn {
+      text-align: center;
+      text-decoration: none;
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+
+    footer {
+      text-align: center;
+      font-size: 11.5px;
+      color: rgba(203, 187, 167, 0.6);
+      padding-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-media">
+        <img src="hero-baiao.jpg" alt="Baião de Dois e pratos nordestinos do Restaurante Família Kariri" />
+        <div class="hero-badges">
+          <span class="pill"><span class="dot" id="status-dot"></span><span id="status-text">Terça a Domingo</span></span>
+          <span class="pill">34 anos no CTN</span>
+        </div>
+      </div>
+      <div class="hero-body">
+        <h1>Família Kariri</h1>
+        <p class="subtitle">
+          O sabor autêntico do sertão nordestino em São Paulo. Escolha onde pedir agora ou venha almoçar com a gente no CTN.
+        </p>
+        <div class="dishes">
+          <span class="dish-chip">Buchada de Bode</span>
+          <span class="dish-chip">Maior Baião de SP</span>
+          <span class="dish-chip">Mandioca Cremosa</span>
+          <span class="dish-chip">Carne de Sol</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-label">
+      <span>Peça no Delivery agora</span>
+      <span class="hint">Entrega rápida na região</span>
+    </div>
+
+    <section class="btn-stack" aria-label="Aplicativos de Delivery">
+      <a class="cta primary-ifood"
+         href="https://www.ifood.com.br/delivery/sao-paulo-sp/restaurante-familia-kariri-ctn-limao-jardim-pereira-leite/158fb60d-2bd3-4cf5-a254-221e929db133"
+         data-track="delivery" data-app="iFood" rel="noopener">
+        <div class="cta-icon ico-ifood">iFood</div>
+        <div class="cta-text">
+          <div class="cta-title">Pedir pelo iFood <span class="tag-fast">Mais pedido</span></div>
+          <div class="cta-sub">Cardápio completo • Buchada, Baião e Porções</div>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="cta"
+         href="https://oia.99app.com/dlp9/ezO16F"
+         data-track="delivery" data-app="99Food" rel="noopener">
+        <div class="cta-icon ico-99">99</div>
+        <div class="cta-text">
+          <div class="cta-title">Pedir pela 99 Food</div>
+          <div class="cta-sub">Pratos nordestinos quentinhos na sua casa</div>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="cta"
+         href="https://www.rappi.com.br/restaurantes/900129336-restaurante-familia-kariri-ctn-lima"
+         data-track="delivery" data-app="Rappi" rel="noopener">
+        <div class="cta-icon ico-rappi">Rappi</div>
+        <div class="cta-text">
+          <div class="cta-title">Pedir pelo Rappi</div>
+          <div class="cta-sub">Restaurante Família Kariri • CTN Limão</div>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="cta"
+         href="https://url-eu.mykeeta.com/yxr6j4Mz"
+         data-track="delivery" data-app="Keeta" rel="noopener">
+        <div class="cta-icon ico-keeta">Keeta</div>
+        <div class="cta-text">
+          <div class="cta-title">Pedir pelo Keeta</div>
+          <div class="cta-sub">Delivery oficial do Família Kariri</div>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+    </section>
+
+    <div class="section-label">
+      <span>Atendimento direto</span>
+      <span class="hint">Encomendas &amp; Salão CTN</span>
+    </div>
+
+    <section class="btn-stack">
+      <a class="cta primary-whats"
+         href="https://wa.me/5511944870240?text=Ol%C3%A1!%20Vim%20pelo%20an%C3%BAncio%20do%20Fam%C3%ADlia%20Kariri%20e%20gostaria%20de%20fazer%20um%20pedido!"
+         data-track="whatsapp" data-app="WhatsApp" rel="noopener">
+        <div class="cta-icon ico-whats">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.32-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.75.98 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.89 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+          </svg>
+        </div>
+        <div class="cta-text">
+          <div class="cta-title">Chamar no WhatsApp</div>
+          <div class="cta-sub">(11) 94487-0240 • Pedidos, reservas e dúvidas</div>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+    </section>
+
+    <section class="preview-grid" aria-label="Destaques do cardápio">
+      <div class="dish-card">
+        <img src="card-buchada.jpg" alt="Buchada de Bode do Família Kariri" loading="lazy" />
+        <div class="dish-card-cap">
+          <strong>Buchada Raiz</strong>
+          <span>+600 mil views no IG</span>
+        </div>
+      </div>
+      <div class="dish-card">
+        <img src="card-mandioca.jpg" alt="Mandioca Cremosa do Família Kariri" loading="lazy" />
+        <div class="dish-card-cap">
+          <strong>Mandioca Cremosa</strong>
+          <span>+100 mil views no IG</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-card">
+      <div class="info-row">
+        <span>📍</span>
+        <div><strong>CTN — Centro de Tradições Nordestinas</strong><br />Rua Jacofer, 615 — Box 05 • Bairro do Limão, São Paulo/SP</div>
+      </div>
+      <div class="info-row">
+        <span>🕒</span>
+        <div><strong>Funcionamento:</strong> Terça a Domingo (fechado às segundas)</div>
+      </div>
+      <div class="mini-links">
+        <a class="mini-btn" href="https://maps.google.com/?q=Rua+Jacofer+615+Bairro+do+Limao+Sao+Paulo" target="_blank" rel="noopener">Abrir no Mapa</a>
+        <a class="mini-btn" href="https://www.instagram.com/restaurantefamiliakariri/" target="_blank" rel="noopener">@restaurantefamiliakariri</a>
+      </div>
+    </section>
+
+    <footer>Restaurante Família Kariri • Desde 1992 no CTN</footer>
+  </main>
+
+  <script>
+    // Dynamic status badge (America/Sao_Paulo — Terça a Domingo)
+    (function () {
+      try {
+        const nowSp = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Sao_Paulo' }));
+        const day = nowSp.getDay(); // 0=Dom, 1=Seg, 2=Ter...6=Sab
+        const dot = document.getElementById('status-dot');
+        const txt = document.getElementById('status-text');
+        if (day === 1) {
+          dot.classList.add('closed');
+          txt.textContent = 'Abrimos amanhã • Ter–Dom';
+        } else {
+          txt.textContent = 'Aberto hoje • Ter–Dom';
+        }
+      } catch (_) {}
+    })();
+
+    // Pixel click tracking with guaranteed fire before navigation
+    document.querySelectorAll('a[data-track]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        const kind = link.getAttribute('data-track');
+        const app = link.getAttribute('data-app') || 'App';
+        const href = link.getAttribute('href');
+        if (typeof window.fbq === 'function') {
+          try {
+            if (kind === 'delivery') {
+              fbq('track', 'InitiateCheckout', {
+                content_name: app,
+                content_category: 'Delivery',
+                value: 95.0,
+                currency: 'BRL'
+              });
+              fbq('trackCustom', 'CliqueAppDelivery', { app: app });
+            } else if (kind === 'whatsapp') {
+              fbq('track', 'Contact', { content_name: 'WhatsApp Familia Kariri' });
+              fbq('track', 'Lead', { content_name: 'WhatsApp Pedido', value: 95.0, currency: 'BRL' });
+            }
+          } catch (_) {}
+          e.preventDefault();
+          setTimeout(function () {
+            window.location.href = href;
+          }, 220);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
